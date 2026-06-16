@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <!-- Blue rounded background -->
+  <rect width="512" height="512" rx="96" fill="#007aff"/>
+  <!-- Mountain silhouette -->
+  <polygon points="256,88 434,392 78,392" fill="white"/>
+  <!-- Snow cap -->
+  <polygon points="256,88 308,188 204,188" fill="#c8e4ff"/>
+</svg>

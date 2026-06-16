@@ -1,0 +1,257 @@
+.app {
+  padding: 0 16px;
+  padding-bottom: calc(32px + env(safe-area-inset-bottom));
+}
+
+/* ── Header ── */
+.app-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: calc(16px + env(safe-area-inset-top)) 0 16px;
+  background: #f2f2f7;
+  margin-bottom: 8px;
+}
+
+.app-header h1 {
+  margin: 0;
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+/* All header buttons are compact to fit on narrow phone screens */
+.header-actions button {
+  padding: 8px 12px;
+  min-height: 44px;
+  font-size: 13px;
+}
+
+/* Primary "Add" button keeps the blue colour */
+.header-actions button:last-child {
+  background: #007aff;
+}
+
+/* ── Form ── */
+.session-form {
+  background: white;
+  padding: 20px;
+  border-radius: 16px;
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+label {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  font-weight: 600;
+  color: #6c6c70;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.checkbox-label {
+  flex-direction: row;
+  align-items: center;
+  min-height: 44px;
+  gap: 10px;
+  text-transform: none;
+  letter-spacing: 0;
+  font-size: 16px;
+  font-weight: 500;
+  color: #1c1c1e;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: 22px;
+  height: 22px;
+  cursor: pointer;
+  accent-color: #007aff;
+  flex-shrink: 0;
+}
+
+input[type="text"],
+input[type="date"],
+input[type="number"],
+select,
+textarea {
+  padding: 12px 14px;
+  border: 1.5px solid #e5e5ea;
+  border-radius: 10px;
+  font-size: 16px; /* 16px prevents iOS auto-zoom on focus */
+  font-family: inherit;
+  color: #1c1c1e;
+  background: white;
+  min-height: 48px;
+  appearance: none;
+  -webkit-appearance: none;
+}
+
+/* Custom dropdown arrow since we removed the default with appearance:none */
+select {
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='8' viewBox='0 0 12 8'%3E%3Cpath d='M1 1l5 5 5-5' stroke='%236c6c70' stroke-width='1.5' fill='none' stroke-linecap='round'/%3E%3C/svg%3E");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  padding-right: 38px;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: #007aff;
+}
+
+textarea {
+  min-height: 90px;
+  resize: vertical;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+}
+
+.form-actions button {
+  flex: 1;
+  min-height: 50px;
+  font-size: 16px;
+}
+
+/* ── Buttons ── */
+button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 12px 20px;
+  min-height: 48px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  font-size: 15px;
+  font-weight: 600;
+  font-family: inherit;
+  background: #1c1c1e;
+  color: white;
+  -webkit-tap-highlight-color: transparent;
+}
+
+button:active {
+  opacity: 0.75;
+}
+
+.btn-secondary {
+  background: #e5e5ea;
+  color: #1c1c1e;
+}
+
+.btn-danger {
+  background: #ff3b30;
+  color: white;
+}
+
+/* ── Session List ── */
+.empty-state {
+  text-align: center;
+  color: #8e8e93;
+  margin-top: 64px;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.session-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.session-card {
+  background: white;
+  padding: 16px;
+  border-radius: 16px;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.07);
+}
+
+.session-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 4px;
+}
+
+.session-date {
+  font-size: 13px;
+  font-weight: 600;
+  color: #8e8e93;
+}
+
+.session-type {
+  font-size: 12px;
+  font-weight: 600;
+  background: #f2f2f7;
+  padding: 3px 10px;
+  border-radius: 99px;
+  color: #6c6c70;
+}
+
+.session-gym {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1c1c1e;
+  margin-bottom: 10px;
+}
+
+.session-details {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  font-size: 13px;
+}
+
+.session-details span {
+  background: #f2f2f7;
+  color: #3c3c43;
+  padding: 4px 10px;
+  border-radius: 6px;
+  font-weight: 500;
+}
+
+.session-notes {
+  margin: 12px 0 0;
+  padding-top: 12px;
+  border-top: 1px solid #f2f2f7;
+  font-size: 14px;
+  color: #6c6c70;
+  line-height: 1.5;
+}
+
+.card-actions {
+  display: flex;
+  gap: 8px;
+  margin-top: 14px;
+  padding-top: 14px;
+  border-top: 1px solid #f2f2f7;
+}
+
+.card-actions button {
+  flex: 1;
+  min-height: 44px;
+  font-size: 14px;
+}
